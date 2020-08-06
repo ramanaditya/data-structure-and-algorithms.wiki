@@ -1,4 +1,4 @@
-![](images/dsa.png)
+![](https://github.com/ramanaditya/data-structure-and-algorithms/raw/master/images/dsa.png)
 
 ![image](https://img.shields.io/badge/code%20style-black-000000.svg)
 [![GitHub license](https://img.shields.io/github/license/ramanaditya/data-structure-and-algorithms.svg?logo=github)](https://github.com/ramanaditya/data-structure-and-algorithms/blob/master/LICENSE)
